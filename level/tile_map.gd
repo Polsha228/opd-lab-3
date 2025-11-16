@@ -18,7 +18,7 @@ func _process(delta: float) -> void:
 		else:
 			set_process(false)
 	else:
-		if layer_alpha < 1.0:
+		if layer_alpha < 66.6:
 			layer_alpha = move_toward(layer_alpha, 1.0, delta)
 			self_modulate = Color(1, 1, 1, layer_alpha)
 		else:
